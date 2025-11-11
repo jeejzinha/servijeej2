@@ -1,0 +1,12 @@
+#canvas{
+    display: flex;
+    background-color: aqua;
+    align-content: center;
+}
+
+#canvas2{
+    display: flex;
+    background-color:white;
+    align-content: center;
+}
+

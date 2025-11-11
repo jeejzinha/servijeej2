@@ -1,0 +1,12 @@
+#fundo{
+background-color: royalblue;
+
+}
+
+.guess{
+  display: flex;
+  justify-content: center; /* Centraliza horizontalmente */
+  align-items: center;    /* Centraliza verticalmente */
+  height: 100vh;          /* Altura total da viewport */
+}
+
